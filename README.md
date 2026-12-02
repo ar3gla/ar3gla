@@ -1,17 +1,7 @@
 # Alfredo Regla
 
-**Computer Engineering Senior · CSULB**  
-Embedded Systems · Hardware Characterization · Low-Level Firmware · ARM Cortex-M4
-
----
-
-## About
-
-Computer Engineering senior at California State University, Long Beach (GPA: 3.57 Major / 3.22 Cumulative) with experience spanning undergraduate research, embedded firmware, and circuit design. I work at the hardware-software boundary — writing low-level C firmware, designing circuits in KiCad, and interfacing directly with microcontroller peripherals.
-
-Currently building a vehicle health platform as a Software Engineering Intern at LA-Tech.org, and serving as an Instructional Student Assistant in the CSULB Embedded Systems lab.
-
-Outside of engineering, I love watching MMA and 70mm films.
+Computer Engineering student at California State University, Long Beach.  
+Embedded systems · Low-level firmware · Circuit design · ARM Cortex-M4
 
 ---
 
