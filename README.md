@@ -13,6 +13,6 @@ Experience
 
 * LA-Tech.org · Software Engineering Intern · Fall 2026 – Present
 * CSULB Embedded Systems Lab · Instructional Student Assistant · Spring 2026 – Present
-* Toor Lab, University of Iowa · Undergraduate Researcher · Summer 2026
+* [Toor Lab](https://ftoor.lab.uiowa.edu/), Department of Electrical Engineering, University of Iowa · Undergraduate Researcher · Summer 2026
 
 [LinkedIn](https://linkedin.com/in/aregla)
