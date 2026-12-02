@@ -1,7 +1,7 @@
 Alfredo Regla  
-Computer Engineering student · CSULB
+Computer Engineer with a passion for embedded systems and low-level hardware.
 
-Selected work
+Projects
 
 * [Othello+](https://github.com/ar3gla/Othello---Capstone-Project). Interactive Othello board with an 8×8 IR sensor matrix, 64 WS2812B LEDs, and an embedded Minimax AI opponent. Designed the KiCad schematic and MOSFET-driven matrix scanner. Selected for CSULB Senior Expo 2026.
 * [UART MCU Communication](https://github.com/ar3gla/UART-Communcation). Dual-microcontroller UART system across 3 channels at 3 baud rates with FSM-driven mode transitions and ring buffer interrupt handling.
