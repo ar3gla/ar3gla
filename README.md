@@ -29,7 +29,7 @@ Calibrated a mid-infrared quantum cascade laser (QCL) gas sensor for trace N₂O
 
 ## Projects
 
-### Othello+ — Reversi-ously Smart *(CECS 490A/B Senior Capstone · Selected for CSULB Senior Expo 2026)*
+### Othello+ — Reversi-ously Smart *(Senior Capstone · Selected for CSULB Senior Expo 2026)*
 **Hardware & Firmware Lead**
 
 Designed the full KiCad circuit schematic for an interactive Othello board integrating an 8×8 IR sensor array, TM4C123GXL MCU, 64 WS2812B addressable LEDs, and an ST7735R LCD. Reduced sensor interfacing from 64 GPIO pins to 16 by designing a MOSFET-driven matrix scanner that powers one row at a time and detects piece placement from the resulting voltage change. Implemented a Minimax AI opponent with Alpha-Beta Pruning (depth-6, ~1–2 s response time).
@@ -38,7 +38,7 @@ Designed the full KiCad circuit schematic for an interactive Othello board integ
 
 ---
 
-### UART MCU Communication *(CECS 447)*
+### UART MCU Communication
 **Lead Programmer**
 
 Dual-microcontroller UART communication system across 3 independent channels at 3 different baud rates with 3 operating modes: PC-to-PC communication, MCU-to-MCU synchronization, and independent LED control. Designed the FSM architecture for mode transitions using a ring buffer and interrupt handlers.
@@ -54,28 +54,28 @@ Real-time Space Invaders on the TM4C123 ARM Cortex-M MCU. Wrote a low-level SSI 
 
 ---
 
-### WeatherQuest — IoT Weather Station *(CECS 447)*
+### WeatherQuest — IoT Weather Station
 CC3100 WiFi + TM4C123 fetching live weather from openweathermap.org and displaying on an ST7735R SPI LCD.
 
 [View Repository](https://github.com/ar3gla/An-Embedded-Weather-Quester.)
 
 ---
 
-### Bluetooth Controlled Robot Car *(CECS 447)*
+### Bluetooth Controlled Robot Car
 HC-05 Bluetooth over UART1 · L298N motor driver · hardware PWM · two operating modes.
 
 [View Repository](https://github.com/ar3gla/A-BlueTooth-Controlled-Robot-Car)
 
 ---
 
-### I2C Communication System *(CECS 447)*
+### I2C Communication System
 MPU6050 IMU · TCS34725 color sensor · I2C LCD backpack · servo control · UART debugging.
 
 [View Repository](https://github.com/ar3gla/I2C-Comminucation-)
 
 ---
 
-### Digital Piano & Music Box *(CECS 447)*
+### Digital Piano & Music Box
 SysTick interrupts · 6-bit R-2R DAC · square wave & sine wave audio · 4 songs · 3 octaves.
 
 [View Repository](https://github.com/ar3gla/Digital-Piano)
@@ -92,10 +92,7 @@ SysTick interrupts · 6-bit R-2R DAC · square wave & sine wave audio · 4 songs
 
 ## Education
 
-**B.S. Computer Engineering** · California State University, Long Beach  
-Major GPA: 3.571 · Cumulative GPA: 3.215 · Expected Fall 2026
-
-*Relevant Coursework:* Embedded Systems I–III · Computer Logic Design I & II · Computer Architecture · Digital Signal Processing · Algorithms · Programming & Data Structures in C++
+**B.S. Computer Engineering** · California State University, Long Beach · Expected Fall 2026
 
 ---
 
