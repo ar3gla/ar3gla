@@ -1,5 +1,5 @@
 Alfredo Regla  
-Computer Engineer with a passion for embedded systems and low-level hardware.
+I am a Computer Engineering senior at California State University, Long Beach, expecting to graduate in December 2026. I focus on embedded systems, firmware, and hardware testing.
 
 Projects
 
